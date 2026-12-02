@@ -1,5 +1,4 @@
 #include "../lib/mathematics.h"
-#include "stdio.h"
 // Gregory-Leibniz Formula algorithm
 double pi(){
 	unsigned int n =1000000;
@@ -30,7 +29,4 @@ double exp_e(){
 }
 int abs_x(int a){
 	return a>=0?a:-a;	
-}
-int main(){
-	printf("%d",abs_x(-3.0));
 }
