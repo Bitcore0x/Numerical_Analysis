@@ -19,5 +19,8 @@ double power(double a,double n);//calculer power
 double pi();//calculer pi like pi/4 use tayler seri
 double exp_e();//exp
 int abs_x(int a);
+double factorial(int a);
 double ln();
+double cos_x(double a);
+double sin_x(double a);
 #endif
