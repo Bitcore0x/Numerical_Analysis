@@ -18,11 +18,11 @@ double sqrt(int a){
 				x = 1.0/2.0*(a + a / x);//Xnext =0.5a + (0.5a/x)
 							//what mean 1.0/2.0 it's a x power(1/2) that mean square root 
 		}
-		reurn x;
+		return x;
 	}
 }
 double sqrt_n(int a,int n){
-	double x_n =a;
+	double x =a;
 	if (((n %2 == 0) && a < 0) ||(n == 0)) return NULL;//empty solution 
 	else if(a == 0) return 0.0;//solution 0 are 0
 	else{
